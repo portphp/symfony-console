@@ -33,7 +33,7 @@
         }
     },
     "require-dev": {
-        "phpspec/phpspec": "^8.0"
+        "phpspec/phpspec": "^8.0 || ^9.0"
     },
     "extra": {
         "branch-alias": {
